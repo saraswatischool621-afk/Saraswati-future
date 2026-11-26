@@ -176,6 +176,12 @@ export const schoolContent = {
   ],
 
   gallery: [
+    { src: '/gallery/science-lab-students-visit.jpg', title: 'Discovering science together', label: 'Science laboratory', text: 'Students explore laboratory equipment and learn through observation and practical activities.' },
+    { src: '/gallery/science-lab-demonstration.jpg', title: 'Learning from live demonstrations', label: 'Science activity', text: 'Students watch a teacher demonstrate practical science in the school laboratory.' },
+    { src: '/gallery/school-classroom.jpg', title: 'A welcoming space to learn', label: 'Classroom', text: 'A bright, spacious classroom provides students with a comfortable place to learn.' },
+    { src: '/gallery/science-lab-students.webp', title: 'Learning through discovery', label: 'Science laboratory', text: 'Students explore practical science activities and learn by observing, testing and asking questions.' },
+    { src: '/gallery/modern-classroom.webp', title: 'A space ready for learning', label: 'Classroom', text: 'A bright, well-organised classroom gives students a comfortable place to focus and grow.' },
+    { src: '/gallery/science-lab-demonstration.webp', title: 'Curiosity in action', label: 'Science activity', text: 'Hands-on demonstrations help students connect classroom concepts with real experiences.' },
     { src: '/gallery/sports-band.webp', title: 'Precision, pride, and a steady beat', label: 'Sports Day', text: 'Our students lead with discipline, teamwork and the joy of performing together.' },
     { src: '/gallery/cultural-performance.webp', title: 'Every voice belongs on stage', label: 'Cultural programme', text: 'Music and dance give young learners a confident language for expression.' },
     { src: '/gallery/sports-day.webp', title: 'Play is part of growing', label: 'Sports & games', text: 'Outdoor activity builds balance, friendship and a love of moving well.' },
@@ -195,6 +201,7 @@ export const schoolContent = {
         title: 'Documents And Information',
         documents: [
           { title: 'Copies Of Affiliation / Extension Letter And Recent Extension Of Affiliation, If Any', file: '' },
+          { title: 'MIDC Property Card / Land Certificate (Plot P-52)', file: '/documents/midc-property-card-land-certificate.pdf' },
           { title: 'Copies Of Societies / Trust / Company Registration / Renewal Certificate, As Applicable', file: '/documents/trust-registration-certificate.pdf' },
           { title: 'Copy Of No Objection Certificate (NOC) Issued, If Applicable, By The State Govt. / UT', file: '' },
           { title: "Copies Of Recognition Certificate Under RTE Act, 2009, And It's Renewal If Applicable", file: '/documents/rte-recognition-certificate.pdf' },
@@ -290,3 +297,11 @@ export const schoolContent = {
     ['Belonging', 'A growing school family of 850+ students.'],
   ],
 } as const;
+    
+
+
+      
+      
+             
+     
+                
