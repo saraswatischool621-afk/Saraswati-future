@@ -204,7 +204,22 @@ export const schoolContent = {
           { title: 'MIDC Property Card / Land Certificate (Plot P-52)', file: '/documents/midc-property-card-land-certificate.pdf' },
           { title: 'Copies Of Societies / Trust / Company Registration / Renewal Certificate, As Applicable', file: '/documents/trust-registration-certificate.pdf' },
           { title: 'Copy Of No Objection Certificate (NOC) Issued, If Applicable, By The State Govt. / UT', file: '' },
-          { title: "Copies Of Recognition Certificate Under RTE Act, 2009, And It's Renewal If Applicable", file: '/documents/recognition-certificate/rte-recognition-certificate.pdf' },
+           
+{
+  title: "Copies Of Recognition Certificate Under RTE Act, 2009, And It's Renewal If Applicable",
+  file: '',
+  files: [
+    {
+      file: '/documents/recognition-certificate/rte-recognition-certificate.pdf',
+      label: 'Marathi Recognition Certificate',
+    },
+    {
+      file: '/documents/recognition-certificate/rte-recognition-certificate-english.pdf',
+      label: 'English Recognition Certificate',
+    },
+  ],
+},
+          
           { title: 'Copy Of Valid Building Safety Certificate As Per The National Building Code', file: '/documents/building-safety-certificate.pdf' },
           { title: 'Copy Of Valid Fire Safety Certificate Issued By The Competent Authority', file: '/documents/fire-safety-certificate.pdf' },
           {
